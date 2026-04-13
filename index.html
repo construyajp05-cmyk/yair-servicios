@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yair De Jesus Matias Jaramillo</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body {margin:0;font-family:'Segoe UI',sans-serif;background:#f4f6f9;color:#333}
+    header {background:linear-gradient(90deg,#0f172a,#1e293b);color:#fff;padding:30px;text-align:center}
+    nav {background:#111827;display:flex;justify-content:center;flex-wrap:wrap}
+    nav a {color:#fff;padding:14px 20px;text-decoration:none}
+    nav a:hover {background:#374151}
+    .hero {background:url('https://images.unsplash.com/photo-1581091215367-59ab6b3d1f3b') center/cover;height:320px;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center}
+    .hero div {background:rgba(0,0,0,0.5);padding:20px;border-radius:10px}
+    .container {padding:40px 20px;max-width:1100px;margin:auto}
+    h2 {text-align:center;margin-bottom:30px}
+    .catalogo {display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+    .producto {background:#fff;border-radius:15px;box-shadow:0 6px 15px rgba(0,0,0,0.1);overflow:hidden;transition:.3s}
+    .producto:hover {transform:translateY(-5px)}
+    .producto img {width:100%;height:200px;object-fit:cover}
+    .info {padding:15px;text-align:center}
+    .info i {font-size:30px;margin-bottom:10px;color:#2563eb}
+    .btn {display:inline-block;margin-top:10px;background:#2563eb;color:#fff;padding:10px 15px;border-radius:8px;text-decoration:none}
+    .btn:hover {background:#1d4ed8}
+    .contacto,.testimonios,.galeria,.calificacion {background:#e5e7eb;padding:30px;border-radius:10px;margin-bottom:30px}
+    .galeria img {width:100%;border-radius:10px}
+    .stars i {color:gold;font-size:20px;cursor:pointer}
+    .whatsapp {position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:15px;border-radius:50%;font-size:22px}
+    footer {background:#111827;color:#fff;text-align:center;padding:20px;margin-top:40px}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Yair De Jesus Matias Jaramillo</h1>
+  <p>Servicios Profesionales para Hogar y Empresa</p>
+</header>
+
+<nav>
+  <a href="#">Inicio</a>
+  <a href="#catalogo">Servicios</a>
+  <a href="#galeria">Trabajos</a>
+  <a href="#testimonios">Opiniones</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<div class="hero">
+  <div>
+    <h2>Calidad, Confianza y Experiencia</h2>
+    <p>Soluciones rápidas y garantizadas</p>
+  </div>
+</div>
+
+<div class="container" id="catalogo">
+  <h2>Servicios</h2>
+  <div class="catalogo">
+
+    <div class="producto">
+      <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758">
+      <div class="info">
+        <i class="fas fa-bolt"></i>
+        <h3>Electricidad</h3>
+        <p>Instalaciones y reparaciones eléctricas seguras.</p>
+        <a class="btn" href="https://wa.me/573025846261">Solicitar</a>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
+      <div class="info">
+        <i class="fas fa-paint-roller"></i>
+        <h3>Pinturas</h3>
+        <p>Acabados profesionales interiores y exteriores.</p>
+        <a class="btn" href="https://wa.me/573025846261">Solicitar</a>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+      <div class="info">
+        <i class="fas fa-tools"></i>
+        <h3>Obras Varias</h3>
+        <p>Remodelaciones y arreglos generales.</p>
+        <a class="btn" href="https://wa.me/573025846261">Solicitar</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="container galeria" id="galeria">
+  <h2>Trabajos Realizados</h2>
+  <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+</div>
+
+<div class="container testimonios" id="testimonios">
+  <h2>Opiniones de Clientes</h2>
+  <p>"Excelente trabajo, muy responsable" ⭐⭐⭐⭐⭐</p>
+  <p>"Muy recomendado, buen precio y calidad" ⭐⭐⭐⭐⭐</p>
+</div>
+
+<div class="container calificacion">
+  <h2>Califica Nuestro Servicio</h2>
+  <div class="stars" onclick="calificar(event)">
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+  </div>
+  <p id="mensaje"></p>
+</div>
+
+<div class="container contacto" id="contacto">
+  <h2>Contacto</h2>
+  <p><strong>Email:</strong> yairmatias05@gmail.com</p>
+  <p><strong>Teléfono:</strong> 3025846261</p>
+  <a class="btn" href="https://wa.me/573025846261">WhatsApp</a>
+</div>
+
+<a class="whatsapp" href="https://wa.me/573025846261"><i class="fab fa-whatsapp"></i></a>
+
+<footer>
+  <p>© 2026 Yair De Jesus Matias Jaramillo</p>
+</footer>
+
+<script>
+function calificar(e){
+  const stars = document.querySelectorAll('.stars i');
+  stars.forEach((star,index)=>{
+    if(e.target===star){
+      document.getElementById('mensaje').innerText = 'Gracias por tu calificación de ' + (index+1) + ' estrellas';
+    }
+  });
+}
+</script>
+
+</body>
+</html>
